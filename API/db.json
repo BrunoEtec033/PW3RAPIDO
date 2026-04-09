@@ -1,0 +1,93 @@
+{
+  "anunciantes": [
+    { "id": 1, "email": "joao@email.com", "senha": "123456", "nome": "João Silva", "contato": "11999999999" },
+    { "id": 2, "email": "maria@email.com", "senha": "123456", "nome": "Maria Souza", "contato": "11988888888" },
+    { "id": 3, "email": "carlos@email.com", "senha": "123456", "nome": "Carlos Pereira", "contato": "11977777777" },
+    { "id": 4, "email": "ana@email.com", "senha": "123456", "nome": "Ana Costa", "contato": "11966666666" },
+    { "id": 5, "email": "pedro@email.com", "senha": "123456", "nome": "Pedro Santos", "contato": "11955555555" },
+    { "id": 6, "email": "lucia@email.com", "senha": "123456", "nome": "Lúcia Oliveira", "contato": "11944444444" },
+    { "id": 7, "email": "marcos@email.com", "senha": "123456", "nome": "Marcos Lima", "contato": "11933333333" },
+    { "id": 8, "email": "fernanda@email.com", "senha": "123456", "nome": "Fernanda Rocha", "contato": "11922222222" },
+    { "id": 9, "email": "roberto@email.com", "senha": "123456", "nome": "Roberto Alves", "contato": "11911111111" },
+    { "id": 10, "email": "patricia@email.com", "senha": "123456", "nome": "Patrícia Mendes", "contato": "11900000000" }
+  ],
+  "fabricantes": [
+    { "id": 1, "nome": "Toyota", "logo": "toyota.png" },
+    { "id": 2, "nome": "Honda", "logo": "honda.png" },
+    { "id": 3, "nome": "Ford", "logo": "ford.png" },
+    { "id": 4, "nome": "Chevrolet", "logo": "chevrolet.png" },
+    { "id": 5, "nome": "Volkswagen", "logo": "volkswagen.png" },
+    { "id": 6, "nome": "BMW", "logo": "bmw.png" },
+    { "id": 7, "nome": "Mercedes-Benz", "logo": "mercedes.png" },
+    { "id": 8, "nome": "Audi", "logo": "audi.png" },
+    { "id": 9, "nome": "Nissan", "logo": "nissan.png" },
+    { "id": 10, "nome": "Hyundai", "logo": "hyundai.png" }
+  ],
+  "categorias": [
+    { "id": 1, "nome": "SUV", "icone": "suv.png" },
+    { "id": 2, "nome": "Sedan", "icone": "sedan.png" },
+    { "id": 3, "nome": "Hatch", "icone": "hatch.png" },
+    { "id": 4, "nome": "Pickup", "icone": "pickup.png" },
+    { "id": 5, "nome": "Coupé", "icone": "coupe.png" },
+    { "id": 6, "nome": "Conversível", "icone": "convertible.png" },
+    { "id": 7, "nome": "Minivan", "icone": "minivan.png" },
+    { "id": 8, "nome": "Wagon", "icone": "wagon.png" },
+    { "id": 9, "nome": "Esportivo", "icone": "esportivo.png" },
+    { "id": 10, "nome": "Luxo", "icone": "luxo.png" }
+  ],
+
+//"veiculos": []
+
+   "veiculos": [
+    { "id": 1, "Anunciantes_id": 1, "Fabricantes_id": 1, "modelo": "Corolla", "descricao": "Carro confortável e econômico", "valor": 85000, "ano": 2020, "ano_modelo": 2021, "fotos": ["https://i.pinimg.com/736x/74/61/4d/74614d884940788ce8d1a6ef46fcb8a9.jpg", "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"] },
+    { "id": 2, "Anunciantes_id": 2, "Fabricantes_id": 2, "modelo": "Civic", "descricao": "Sedan esportivo e confiável", "valor": 95000, "ano": 2019, "ano_modelo": 2020, "fotos": ["https://i.pinimg.com/736x/a5/3b/bb/a53bbbd2c67cffed5216aa08d949380f.jpg", "https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"] },
+    { "id": 3, "Anunciantes_id": 1, "Fabricantes_id": 3, "modelo": "EcoSport", "descricao": "SUV compacto ideal para cidade", "valor": 70000, "ano": 2018, "ano_modelo": 2019, "fotos": ["https://i.pinimg.com/736x/e2/0a/ea/e20aea35ad5abb12cf4d420d3d91e5e5.jpg", "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"] },
+    { "id": 4, "Anunciantes_id": 3, "Fabricantes_id": 4, "modelo": "Onix", "descricao": "Hatchback moderno e eficiente", "valor": 60000, "ano": 2021, "ano_modelo": 2022, "fotos": ["https://i.pinimg.com/736x/13/f1/33/13f133e3f13ea0eb7a1fe205ac68253f.jpg", "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"] },
+    { "id": 5, "Anunciantes_id": 4, "Fabricantes_id": 5, "modelo": "Golf", "descricao": "Sedan premium com tecnologia avançada", "valor": 120000, "ano": 2022, "ano_modelo": 2023, "fotos": ["https://i.pinimg.com/736x/83/6e/ba/836eba724bca10b49398d5bbba5291cf.jpg", "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"] },
+    { "id": 6, "Anunciantes_id": 5, "Fabricantes_id": 6, "modelo": "X3", "descricao": "SUV luxuoso e potente", "valor": 250000, "ano": 2020, "ano_modelo": 2021, "fotos": ["https://i.pinimg.com/736x/8c/54/a2/8c54a26c01fb6302887cdb4dde480885.jpg", "https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"] },
+    { "id": 7, "Anunciantes_id": 6, "Fabricantes_id": 7, "modelo": "Classe C", "descricao": "Sedan executivo confortável", "valor": 180000, "ano": 2019, "ano_modelo": 2020, "fotos": ["https://i.pinimg.com/1200x/ef/2d/ad/ef2dad8d9c9ab681b96e007847eee0e5.jpg", "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"] },
+    { "id": 8, "Anunciantes_id": 7, "Fabricantes_id": 8, "modelo": "A3", "descricao": "Hatchback esportivo e elegante", "valor": 150000, "ano": 2021, "ano_modelo": 2022, "fotos": ["https://i.pinimg.com/736x/cc/98/4d/cc984d458499bf6f6dd73328df45465b.jpg", "https://images.unsplash.com/photo-1549399735-cef2e2c3f638?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"] },
+    { "id": 9, "Anunciantes_id": 8, "Fabricantes_id": 9, "modelo": "Sentra", "descricao": "Sedan confiável para o dia a dia", "valor": 75000, "ano": 2018, "ano_modelo": 2019, "fotos": ["https://i.pinimg.com/736x/aa/82/89/aa828991f7df5441863c38a0a7198894.jpg", "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"] },
+    { "id": 10, "Anunciantes_id": 9, "Fabricantes_id": 10, "modelo": "HB20", "descricao": "Hatch compacto e econômico", "valor": 55000, "ano": 2020, "ano_modelo": 2021, "fotos": ["https://i.pinimg.com/736x/58/af/5e/58af5e394a5ebca13f77fac427c5fd95.jpg", "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"] },
+    { "id": 11, "Anunciantes_id": 10, "Fabricantes_id": 1, "modelo": "Hilux", "descricao": "Pickup robusta para trabalho", "valor": 140000, "ano": 2019, "ano_modelo": 2020, "fotos": ["https://i.pinimg.com/736x/ad/4c/15/ad4c15850d649beec8c780ce2dfe04f6.jpg", "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"] },
+    { "id": 12, "Anunciantes_id": 1, "Fabricantes_id": 2, "modelo": "HR-V", "descricao": "SUV versátil e espaçoso", "valor": 110000, "ano": 2021, "ano_modelo": 2022, "fotos": ["https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80", "https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"] },
+    { "id": 13, "Anunciantes_id": 2, "Fabricantes_id": 3, "modelo": "Ranger", "descricao": "Pickup potente e durável", "valor": 160000, "ano": 2020, "ano_modelo": 2021, "fotos": ["https://images.unsplash.com/photo-1549399735-cef2e2c3f638?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80", "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"] },
+    { "id": 14, "Anunciantes_id": 3, "Fabricantes_id": 4, "modelo": "S10", "descricao": "Pickup versátil para aventuras", "valor": 130000, "ano": 2019, "ano_modelo": 2020, "fotos": ["https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80", "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"] },
+    { "id": 15, "Anunciantes_id": 4, "Fabricantes_id": 5, "modelo": "Tiguan", "descricao": "SUV familiar e confortável", "valor": 140000, "ano": 2021, "ano_modelo": 2022, "fotos": ["https://images.unsplash.com/photo-1549399735-cef2e2c3f638?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80", "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"] },
+    { "id": 16, "Anunciantes_id": 5, "Fabricantes_id": 6, "modelo": "Serie 3", "descricao": "Sedan esportivo de luxo", "valor": 220000, "ano": 2020, "ano_modelo": 2021, "fotos": ["https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80", "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"] },
+    { "id": 17, "Anunciantes_id": 6, "Fabricantes_id": 7, "modelo": "GLC", "descricao": "SUV premium com tecnologia", "valor": 280000, "ano": 2022, "ano_modelo": 2023, "fotos": ["https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80", "https://images.unsplash.com/photo-1549399735-cef2e2c3f638?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"] },
+    { "id": 18, "Anunciantes_id": 7, "Fabricantes_id": 8, "modelo": "Q5", "descricao": "SUV elegante e sofisticado", "valor": 200000, "ano": 2019, "ano_modelo": 2020, "fotos": ["https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80", "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"] },
+    { "id": 19, "Anunciantes_id": 8, "Fabricantes_id": 9, "modelo": "Kicks", "descricao": "SUV urbano e moderno", "valor": 90000, "ano": 2021, "ano_modelo": 2022, "fotos": ["https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80", "https://images.unsplash.com/photo-1549399735-cef2e2c3f638?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"] },
+    { "id": 20, "Anunciantes_id": 9, "Fabricantes_id": 10, "modelo": "Creta", "descricao": "SUV espaçoso e econômico", "valor": 100000, "ano": 2020, "ano_modelo": 2021, "fotos": ["https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80", "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"] }
+   ],
+  "veiculo_categorias": [
+    { "Veiculos_id": 1, "Categorias_id": 2 },
+    { "Veiculos_id": 2, "Categorias_id": 2 },
+    { "Veiculos_id": 3, "Categorias_id": 1 },
+    { "Veiculos_id": 4, "Categorias_id": 3 },
+    { "Veiculos_id": 5, "Categorias_id": 2 },
+    { "Veiculos_id": 6, "Categorias_id": 1 },
+    { "Veiculos_id": 7, "Categorias_id": 2 },
+    { "Veiculos_id": 8, "Categorias_id": 3 },
+    { "Veiculos_id": 9, "Categorias_id": 2 },
+    { "Veiculos_id": 10, "Categorias_id": 3 },
+    { "Veiculos_id": 11, "Categorias_id": 4 },
+    { "Veiculos_id": 12, "Categorias_id": 1 },
+    { "Veiculos_id": 13, "Categorias_id": 4 },
+    { "Veiculos_id": 14, "Categorias_id": 4 },
+    { "Veiculos_id": 15, "Categorias_id": 1 },
+    { "Veiculos_id": 16, "Categorias_id": 2 },
+    { "Veiculos_id": 17, "Categorias_id": 1 },
+    { "Veiculos_id": 18, "Categorias_id": 1 },
+    { "Veiculos_id": 19, "Categorias_id": 1 },
+    { "Veiculos_id": 20, "Categorias_id": 1 },
+    { "Veiculos_id": 5, "Categorias_id": 10 },
+    { "Veiculos_id": 6, "Categorias_id": 10 },
+    { "Veiculos_id": 7, "Categorias_id": 10 },
+    { "Veiculos_id": 16, "Categorias_id": 9 },
+    { "Veiculos_id": 17, "Categorias_id": 10 }
+  ],
+  "admins": [
+    { "email": "admin@email.com", "senha": "admin123" }
+  ]
+}
