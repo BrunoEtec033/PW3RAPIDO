@@ -21,13 +21,13 @@ export function VeiculosList() {
     <div>
       <h1>Lista de Veículos</h1>
 
-      {veiculos.length === 0 ? (
-        <ListaVazia />
-      ) : (
+      {veiculos.length > 0 ?  (
         veiculos.map((veiculo) => (
           <VeiculoCard key={veiculo.id} veiculo={veiculo} />
         ))
-      )}
+      ):(
+        <ListaVazia />
+      ) }
     </div>
   );
 }
