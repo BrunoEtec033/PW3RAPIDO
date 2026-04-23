@@ -25,18 +25,20 @@ export function VeiculosList() {
     return <p>{error}</p>;
   }
 
-  if(!veiculos) {
-    return <ListaVazia/>
-  }
 
-  return (
-    <div>
-      <h1>Lista de Veículos</h1>
-      <button onClick={refetch}>Recarregar</button>
+
+    if (veiculos.length === 0)  {
+      return <ListaVazia/>
+    }
+    return(
+        <div>
+          <h1>Lista de Veículos</h1>
+          <button onClick={refetch}>Recarregar</button>
+          
+         {veiculos.map((v) => (
+            <VeiculoCard key={v.id} veiculo={v} />
+         ))}
+         </div>
+    )
       
-     {veiculos.map((v) => (
-        <VeiculoCard key={v.id} veiculo={v} />
-     ))}
-     </div>
-  );
 }
